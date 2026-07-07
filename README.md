@@ -1,7 +1,7 @@
 # Hi there, I'm Milind Shakya👋
 
 ## 👤 About me
-I'm a Computer Science undergraduate focused on full-stack development, system architecture, and applied data science. I thrive on building structured applications and designing clean, minimalist user interfaces.
+I'm a Computer Science undergraduate focused on full-stack development, and applied data science. I thrive on building structured applications and designing clean, minimalist user interfaces.
 
 <!--## 🚀 What am I currently working on?
 Currently, I am developing **Absolute Theatre**, a comprehensive theatre management platform utilizing Java Servlets and an MVC architecture. I also frequently work on system analysis and design, creating Data Flow Diagrams and UML charts to map out complex business logic. -->
